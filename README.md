@@ -1,4 +1,4 @@
-## Hi there 👋
+## こんにちは🐨
 
 <!--
 **0-koala-daisuki-0/0-koala-daisuki-0** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
